@@ -1,0 +1,2870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Essential Meta Tags -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<!-- Primary Meta Tags -->
+<title>Maryam Kitchen | Revolutionary Dining Experience | Global Fusion Cuisine</title>
+<meta name="title" content="Maryam Kitchen | Revolutionary Dining Experience | Global Fusion Cuisine">
+<meta name="description" content="Experience culinary artistry where global flavors meet revolutionary dining. Maryam Kitchen offers Michelin-star quality fusion cuisine with farm-to-table freshness in Abuja, Lagos, and beyond.">
+<meta name="keywords" content="Maryam Kitchen, fine dining, global fusion cuisine, Abuja restaurant, luxury dining, Michelin-star quality, farm-to-table, gourmet food, culinary excellence, restaurant booking">
+<meta name="author" content="Maryam Kitchen">
+<meta name="robots" content="index, follow">
+<meta name="language" content="English">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nuhudatti.github.io/maryam-kitchen/">
+<meta property="og:title" content="Maryam Kitchen | Revolutionary Dining Experience">
+<meta property="og:description" content="Experience culinary artistry where global flavors meet revolutionary dining. Maryam Kitchen offers Michelin-star quality fusion cuisine with farm-to-table freshness.">
+<meta property="og:image" content="https://nuhudatti.github.io/maryam-kitchen/meta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Maryam Kitchen">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://nuhudatti.github.io/maryam-kitchen/">
+<meta property="twitter:title" content="Maryam Kitchen | Revolutionary Dining Experience">
+<meta property="twitter:description" content="Experience culinary artistry where global flavors meet revolutionary dining. Maryam Kitchen offers Michelin-star quality fusion cuisine with farm-to-table freshness.">
+<meta property="twitter:image" content="https://nuhudatti.github.io/maryam-kitchen/meta.png">
+
+<!-- Additional Meta Tags -->
+<meta name="theme-color" content="#8B0000">
+<meta name="msapplication-TileColor" content="#8B0000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Restaurant Specific Meta Tags -->
+<meta name="restaurant:menu" content="https://nuhudatti.github.io/maryam-kitchen/menu">
+<meta name="restaurant:contact_info" content="+2348000000000">
+<meta name="restaurant:price_range" content="₦₦₦₦">
+<meta name="restaurant:cuisine" content="Global Fusion">
+<meta name="restaurant:serves_cuisine" content="Global Fusion, Fine Dining">
+<meta name="restaurant:opening_hours" content="Mo-Su 11:00-23:00">
+
+<!-- Geo Location Meta Tags -->
+<meta name="geo.region" content="NG-AB">
+<meta name="geo.placename" content="Abuja">
+<meta name="geo.position" content="9.0765;7.3986">
+<meta name="ICBM" content="9.0765, 7.3986">
+
+<!-- Canonical URL -->
+<link rel="canonical" href="https://nuhudatti.github.io/maryam-kitchen/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">   
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Three.js & Vanta.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.21/dist/vanta.net.min.js"></script>
+    
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    
+    <style>
+        :root {
+            --gold: #E5B80B;
+            --burgundy: #800020;
+            --deep-purple: #4B0082;
+            --navy: #1a1f36;
+            --light-navy: #2a2f46;
+            --cream: #f5f5f0;
+            --ivory: #FFFFF0;
+            --dark-text: #333333;
+            --light-text: #ffffff;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --shadow-heavy: 0 20px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-text);
+            background-color: var(--cream);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .luxury-text {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Cosmic Preloader */
+        .cosmic-preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(ellipse at 20% 20%, var(--deep-purple) 0%, transparent 40%),
+                radial-gradient(ellipse at 80% 80%, var(--burgundy) 0%, transparent 40%),
+                linear-gradient(135deg, var(--navy) 0%, #0a0e1f 50%, rgba(229, 184, 11, 0.02) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 1s ease, visibility 1s ease;
+        }
+
+        .cosmic-preloader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .quantum-core {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin-bottom: 2rem;
+        }
+
+        .core-spinner {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 3px solid transparent;
+            border-top: 3px solid var(--gold);
+            border-radius: 50%;
+            animation: spin 2s linear infinite;
+        }
+
+        .core-spinner:nth-child(2) {
+            border-top: 3px solid var(--burgundy);
+            animation: spin 1.5s linear infinite reverse;
+        }
+
+        .core-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 30px;
+            height: 30px;
+            background: radial-gradient(circle, var(--gold), #d4a30c);
+            border-radius: 50%;
+            box-shadow: 0 0 20px var(--gold), 0 0 40px var(--gold);
+            animation: pulse 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes pulse {
+            0% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 0 20px var(--gold), 0 0 40px var(--gold); }
+            100% { transform: translate(-50%, -50%) scale(1.2); box-shadow: 0 0 30px var(--gold), 0 0 60px var(--gold); }
+        }
+
+        .loading-text {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .loading-text h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(45deg, var(--light-text), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .progress-container {
+            width: 300px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-top: 1.5rem;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--gold), #ffd700);
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.3s ease;
+            box-shadow: 0 0 10px var(--gold);
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(26, 31, 54, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+        }
+
+        header.scrolled {
+            padding: 1rem 5%;
+            background-color: rgba(128, 0, 32, 0.95);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--light-text);
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2.5rem;
+            position: relative;
+        }
+
+        nav ul li a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover {
+            color: var(--gold);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+        }
+
+        .cart-icon {
+            position: relative;
+            margin-right: 1.5rem;
+            cursor: pointer;
+            color: var(--light-text);
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .cart-icon:hover {
+            color: var(--gold);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--gold);
+            color: var(--navy);
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, var(--gold), #d4a30c);
+            color: var(--navy);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(229, 184, 11, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(229, 184, 11, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(128, 0, 32, 0.4), rgba(75, 0, 130, 0.4));
+            z-index: -1;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--light-text);
+            z-index: 2;
+            max-width: 900px;
+            padding: 0 2rem;
+        }
+
+        .hero h1 {
+            font-size: 5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s forwards 0.5s;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s forwards 0.8s;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1s forwards 1.1s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), #d4a30c);
+            color: var(--navy);
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(229, 184, 11, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(229, 184, 11, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--light-text);
+            border: 2px solid var(--light-text);
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--light-text);
+            font-size: 1.5rem;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        /* About Section */
+        .about {
+            padding: 8rem 5%;
+            background-color: var(--ivory);
+            position: relative;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-text h2 {
+            font-size: 3.5rem;
+            color: var(--burgundy);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: var(--dark-text);
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .feature-icon {
+            background: linear-gradient(135deg, var(--gold), #d4a30c);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--navy);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--burgundy);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 6rem 5%;
+            background-color: var(--cream);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2 {
+            font-size: 3.5rem;
+            color: var(--burgundy);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--dark-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .menu-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            background: transparent;
+            color: var(--dark-text);
+            border: 1px solid var(--burgundy);
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .category-btn.active, .category-btn:hover {
+            background: var(--burgundy);
+            color: white;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .menu-item {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .menu-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .menu-image {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .menu-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .menu-item:hover .menu-image img {
+            transform: scale(1.05);
+        }
+
+        .menu-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--burgundy);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .menu-content {
+            padding: 1.5rem;
+        }
+
+        .menu-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .menu-content p {
+            color: var(--dark-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .menu-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--gold);
+        }
+
+        .add-to-cart {
+            background-color: var(--burgundy);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .add-to-cart:hover {
+            background-color: var(--deep-purple);
+            transform: translateY(-2px);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 8rem 5%;
+            background: linear-gradient(135deg, var(--burgundy), var(--deep-purple));
+            color: var(--light-text);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery .section-title h2 {
+            color: var(--light-text);
+        }
+
+        .gallery .section-title p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .gallery-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition);
+            opacity: 0;
+            transform: translateY(30px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gallery-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            background-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .gallery-image {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-image img {
+            transform: scale(1.05);
+        }
+
+        .gallery-content {
+            padding: 1.5rem;
+        }
+
+        .gallery-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-content p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 8rem 5%;
+            background: linear-gradient(135deg, var(--navy), var(--light-navy));
+            color: var(--light-text);
+        }
+
+        .testimonial-slider {
+            max-width: 1000px;
+            margin: 3rem auto 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial-slide {
+            min-width: 100%;
+            padding: 0 2rem;
+            box-sizing: border-box;
+        }
+
+        .testimonial-content {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 3rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-content:before {
+            content: '"';
+            font-size: 8rem;
+            position: absolute;
+            top: -30px;
+            left: 30px;
+            color: rgba(255, 255, 255, 0.1);
+            font-family: serif;
+        }
+
+        .testimonial-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .author-info p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .slider-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background: var(--gold);
+            transform: scale(1.2);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 8rem 5%;
+            background-color: var(--cream);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info h3 {
+            font-size: 2.5rem;
+            color: var(--burgundy);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-details {
+            margin-bottom: 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold), #d4a30c);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--navy);
+            font-size: 1.2rem;
+        }
+
+        .contact-text h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-text p {
+            color: var(--dark-text);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: var(--burgundy);
+            transform: translateY(-3px);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--navy);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(229, 184, 11, 0.2);
+        }
+
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--burgundy), var(--deep-purple));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            font-size: 1.1rem;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(128, 0, 32, 0.3);
+        }
+
+        /* Shopping Cart */
+        .cart-sidebar {
+            position: fixed;
+            top: 0;
+            right: -450px;
+            width: 420px;
+            height: 100vh;
+            background-color: white;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+            z-index: 1100;
+            transition: var(--transition);
+            overflow-y: auto;
+            padding: 2rem;
+        }
+
+        .cart-sidebar.active {
+            right: 0;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-header h3 {
+            font-size: 1.5rem;
+            color: var(--navy);
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark-text);
+        }
+
+        .cart-items {
+            margin-bottom: 2rem;
+        }
+
+        .cart-item {
+            display: flex;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-item-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-right: 1rem;
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-details {
+            flex: 1;
+        }
+
+        .cart-item-details h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .cart-item-price {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            margin-top: 0.5rem;
+        }
+
+        .quantity-btn {
+            background: #f0f0f0;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .quantity {
+            margin: 0 0.8rem;
+            font-weight: 600;
+        }
+
+        .remove-item {
+            background: none;
+            border: none;
+            color: #ff6b6b;
+            cursor: pointer;
+            margin-left: auto;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            padding-top: 1rem;
+            border-top: 2px solid #eee;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--burgundy), var(--deep-purple));
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(128, 0, 32, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--navy);
+            color: var(--light-text);
+            padding: 5rem 5% 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-column h4 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--gold);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-column ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--gold);
+        }
+
+        .footer-social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--light-text);
+            transition: var(--transition);
+        }
+
+        .footer-social-links a:hover {
+            background-color: var(--gold);
+            color: var(--navy);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0) translateX(-50%);
+            }
+            40% {
+                transform: translateY(-10px) translateX(-50%);
+            }
+            60% {
+                transform: translateY(-5px) translateX(-50%);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Video Modal */
+        .video-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1200;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .video-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            width: 800px;
+        }
+
+        .modal-video {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 4rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .cart-sidebar {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .video-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 10px;
+        }
+
+        /* Particle Background */
+        .particles-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+        }
+
+        /* Loading Animation */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading-content {
+            text-align: center;
+            color: white;
+        }
+
+        .loading-spinner {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--gold);
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1.5rem;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, var(--burgundy), var(--deep-purple));
+            color: white;
+            text-align: center;
+        }
+
+        .newsletter-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .newsletter h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 30px 0 0 30px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+        }
+
+        .newsletter-btn {
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 0 30px 30px 0;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .newsletter-btn:hover {
+            background: #d4a30c;
+        }
+
+        /* Global Locations */
+        .locations {
+            padding: 8rem 5%;
+            background-color: var(--ivory);
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .location-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .location-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .location-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .location-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .location-card:hover .location-image img {
+            transform: scale(1.05);
+        }
+
+        .location-content {
+            padding: 1.5rem;
+        }
+
+        .location-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .location-content p {
+            color: var(--dark-text);
+            margin-bottom: 1rem;
+        }
+
+        .location-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--burgundy);
+            font-weight: 600;
+        }
+
+        /* Booking Modal */
+        .booking-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 14, 31, 0.98);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            backdrop-filter: blur(20px);
+            padding: 1rem;
+        }
+
+        .booking-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .booking-container {
+            position: relative;
+            width: 95%;
+            max-width: 700px;
+            background: rgba(26, 31, 54, 0.95);
+            border: 1px solid rgba(229, 184, 11, 0.3);
+            border-radius: 25px;
+            overflow: hidden;
+            transform: scale(0.8) rotateX(15deg);
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            backdrop-filter: blur(30px);
+            box-shadow: 0 0 100px rgba(229, 184, 11, 0.2);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .booking-modal.active .booking-container {
+            transform: scale(1) rotateX(0);
+        }
+
+        .booking-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2.5rem 2.5rem 1.5rem;
+            background: linear-gradient(135deg, rgba(229, 184, 11, 0.1), transparent);
+            border-bottom: 1px solid rgba(229, 184, 11, 0.2);
+        }
+
+        .booking-header h2 {
+            color: var(--light-text);
+            font-size: 2.2rem;
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(45deg, var(--light-text), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .booking-close {
+            background: rgba(229, 184, 11, 0.2);
+            border: none;
+            color: var(--light-text);
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .booking-close:hover {
+            background: var(--gold);
+            color: var(--navy);
+            transform: rotate(180deg) scale(1.1);
+        }
+
+        .booking-body {
+            padding: 2rem 2.5rem 2.5rem;
+        }
+
+        .booking-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .booking-form-group {
+            position: relative;
+            margin-bottom: 0.5rem;
+        }
+
+        .booking-form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .booking-form-label {
+            display: block;
+            margin-bottom: 0.7rem;
+            color: var(--light-text);
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .booking-form-input, .booking-form-select, .booking-form-textarea {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: var(--light-text);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+
+        .booking-form-input:focus, .booking-form-select:focus, .booking-form-textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 2px rgba(229, 184, 11, 0.2);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .booking-form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .booking-form-submit {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, var(--gold), #d4a30c);
+            color: var(--navy);
+            border: none;
+            padding: 1.2rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(229, 184, 11, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+
+        .booking-form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(229, 184, 11, 0.4);
+        }
+
+        .booking-form-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .success-message.active {
+            display: block;
+        }
+
+        .success-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            animation: successPulse 1s ease;
+        }
+
+        @keyframes successPulse {
+            0% { transform: scale(0.8); opacity: 0; }
+            70% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .success-message h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--light-text);
+        }
+
+        .success-message p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cosmic Preloader -->
+    <div class="cosmic-preloader" id="preloader">
+        <div class="quantum-core">
+            <div class="core-spinner"></div>
+            <div class="core-spinner"></div>
+            <div class="core-center"></div>
+        </div>
+        
+        <div class="loading-text">
+            <h2>Initializing Culinary Excellence<span class="loading-dots"><span>.</span><span>.</span><span>.</span></span></h2>
+            <p>Loading revolutionary dining experience</p>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#" class="logo"><i class="fas fa-utensils"></i>Maryam<span>Kitchen</span></a>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <div class="cart-icon" id="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <!-- <button class="cta-button" id="book-table-btn">Book Table</button> -->
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video class="video-background" autoplay muted loop>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-cooking-a-meal-in-a-modern-kitchen-42913-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+        <div class="hero-content">
+            <h1 class="luxury-text">Beyond Culinary Excellence</h1>
+            <p>Where global flavors meet revolutionary dining experiences. A journey through taste that transcends borders and redefines luxury dining.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="view-menu-btn"><i class="fas fa-book-open"></i> View Menu</button>
+                <button class="btn-secondary" id="book-experience-btn"><i class="fas fa-calendar-alt"></i> Book Experience</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Maryam Kitchen</h2>
+                <p>Where culinary artistry meets global sophistication. Our kitchen is a laboratory of flavors, where traditional techniques merge with revolutionary approaches to create dining experiences that transcend imagination.</p>
+                <p>Each dish tells a story of culture, passion, and innovation. We source the finest ingredients from around the world to create masterpieces that are not just meals, but culinary journeys.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div>
+                            <h4>Farm-to-Table Freshness</h4>
+                            <p>Locally sourced organic ingredients</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div>
+                            <h4>Global Fusion Cuisine</h4>
+                            <p>Inspired by flavors from 5 continents</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <h4>Michelin-Star Quality</h4>
+                            <p>Award-winning culinary expertise</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4>Sustainable Practices</h4>
+                            <p>Eco-friendly and ethical operations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Maryam Kitchen Interior">
+                <div class="image-badge">Since 2015</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="section-title">
+            <h2>Revolutionary Menu</h2>
+            <p>Discover our exclusive culinary creations that blend traditional flavors with innovative techniques from around the world.</p>
+        </div>
+        
+        <div class="menu-categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="starters">Starters</button>
+            <button class="category-btn" data-category="mains">Main Courses</button>
+            <button class="category-btn" data-category="desserts">Desserts</button>
+            <button class="category-btn" data-category="drinks">Drinks</button>
+        </div>
+        
+        <div class="menu-grid" id="menu-grid">
+            <!-- Menu items will be dynamically added here -->
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-title">
+            <h2>Culinary Art Gallery</h2>
+            <p>Experience the visual symphony of our dishes, where every plate is a masterpiece of color, texture, and composition.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item visible">
+                <div class="gallery-image">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Signature Dish">
+                </div>
+                <div class="gallery-content">
+                    <h3>Truffle Infused Risotto</h3>
+                    <p>Arborio rice with black truffle, parmesan foam, and micro herbs</p>
+                </div>
+            </div>
+            <div class="gallery-item visible">
+                <div class="gallery-image">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Gourmet Pizza">
+                </div>
+                <div class="gallery-content">
+                    <h3>Artisan Wood-Fired Pizza</h3>
+                    <p>48-hour fermented dough with seasonal toppings and imported cheeses</p>
+                </div>
+            </div>
+            <div class="gallery-item visible">
+                <div class="gallery-image">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Gourmet Burger">
+                </div>
+                <div class="gallery-content">
+                    <h3>Wagyu Beef Burger</h3>
+                    <p>Premium Wagyu beef with truffle aioli and artisanal brioche bun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>Guest Experiences</h2>
+            <p style="color: #ddd;">Hear from our cherished guests who have experienced the magic of Maryam Kitchen.</p>
+        </div>
+        <div class="testimonial-slider">
+            <div class="testimonial-track">
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"My dining experience at Maryam Kitchen was truly exceptional. The attention to detail, the elegance of presentation, and the fusion of global flavors were simply world-class. Every dish reflected passion, creativity, and perfection — a true masterpiece of culinary excellence"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="./img/capt abba 01.jpg" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Abba</h4>
+                                <p>Pilot</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Maryam Kitchen is pure elegance. Every detail — from the atmosphere to the taste — reflects sophistication at the highest level. It’s more than dining; it’s a statement of refined living and global excellence."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="./img/ahmad- shaffi.jpg" alt="James Wilson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Ahmed</h4>
+                                <p>Rising Icon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Maryam Kitchen is a canvas of flavors and emotions. Every dish tells a story — rich, expressive, and beautifully composed. It’s not just food; it’s art in motion, crafted with passion and imagination."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="./img/saliha.jpg" alt="Aisha Ahmed">
+                            </div>
+                            <div class="author-info">
+                                <h4>Saliha</h4>
+                                <p>Creative Director & Visual Artist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Working with Maryam Kitchen for our corporate event was an incredible experience. They understood our vision and created a culinary masterpiece that honored our diverse team while being incredibly innovative and delicious."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="" alt="Aisha Ahmed">
+                            </div>
+                            <div class="author-info">
+                                <h4>Aisha Ahmed</h4>
+                                <p>CEO, Dubai</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+            <div class="slider-nav">
+                <div class="slider-dot active"></div>
+                <div class="slider-dot"></div>
+                <div class="slider-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Locations -->
+    <section class="locations" id="locations">
+        <div class="section-title">
+            <h2>Global Presence</h2>
+            <p>Experience Maryam Kitchen's revolutionary dining across the world's most vibrant cities.</p>
+        </div>
+        <div class="locations-grid">
+            <div class="location-card">
+                <div class="location-image">
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Abuja Location">
+                </div>
+                <div class="location-content">
+                    <h3>Abuja Flagship</h3>
+                    <p>Our flagship location in the heart of Nigeria's capital, featuring our most innovative culinary creations.</p>
+                    <div class="location-meta">
+                        <span>Opening Soon</span>
+                        <span>★★★★★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">
+                    <img src="https://images.unsplash.com/photo-1546436836-07a91091f160?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Lagos Location">
+                </div>
+                <div class="location-content">
+                    <h3>Lagos Waterfront</h3>
+                    <p>Spectacular waterfront dining with panoramic views and exclusive seafood specialties.</p>
+                    <div class="location-meta">
+                        <span> Coming Soon</span>
+                        <span>★★★★★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">
+                    <img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="New York Location">
+                </div>
+                <div class="location-content">
+                    <h3>New York Skyline</h3>
+                    <p>Manhattan's newest culinary destination with breathtaking city views and avant-garde cuisine.</p>
+                    <div class="location-meta">
+                        <span> Coming Soon</span>
+                        <span>★★★★★</span>
+                    </div>
+                </div>
+            </div>
+            <div class="location-card">
+                <div class="location-image">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Dubai Location">
+                </div>
+                <div class="location-content">
+                    <h3>Dubai Marina</h3>
+                    <p>Luxury dining experience in the heart of Dubai with Middle Eastern fusion specialties.</p>
+                    <div class="location-meta">
+                        <span> Coming Soon</span>
+                        <span>★★★★★</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h3>Join Our Culinary Revolution</h3>
+            <p>Subscribe to receive updates on new menu items, exclusive events, and culinary insights.</p>
+            <form class="newsletter-form" id="newsletter-form" action="https://formspree.io/f/xrbozewl" method="POST">
+                <input type="email" class="newsletter-input" name="email" placeholder="Your email address" required>
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Visit Our Kitchen</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Abuja Flagship</h4>
+                            <p>Suite 007 Capital Hub, Ahmadu Bello Way, Abuja, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Opening Hours</h4>
+                            <p>Monday-Sunday 11AM-11PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Call Now</h4>
+                            <p>+234 800 000 0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <p>+234 800 000 0000</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Book a Table</h3>
+                <form id="booking-form" action="https://formspree.io/f/xrbozewl" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <select id="time" name="time" class="form-control" required>
+                            <option value="">Select a time</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests" class="form-control" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="7">7+ People</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Special Requests</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="Any dietary restrictions or special occasions..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total-price">₦0.00</span>
+        </div>
+        <button class="checkout-btn">Place Order</button>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal" id="booking-modal">
+        <div class="booking-container">
+            <div class="booking-header">
+                <h2>Book Your Experience</h2>
+                <button class="booking-close" id="booking-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="booking-body">
+                <form class="booking-form" id="booking-form-modal" action="https://formspree.io/f/xrbozewl" method="POST">
+                    <input type="hidden" name="_subject" value="New Experience Booking - Maryam Kitchen">
+                    <input type="hidden" name="_replyto" value="noreply@maryamkitchen.com">
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" class="booking-form-input" placeholder="Enter your first name" required>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" class="booking-form-input" placeholder="Enter your last name" required>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="booking-form-input" placeholder="your.email@example.com" required>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="booking-form-input" placeholder="+234 800 000 0000" required>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="preferredDate">Preferred Date</label>
+                        <input type="date" id="preferredDate" name="preferredDate" class="booking-form-input" required>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="preferredTime">Preferred Time</label>
+                        <select id="preferredTime" name="preferredTime" class="booking-form-select" required>
+                            <option value="">Select a time</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                    
+                    <div class="booking-form-group full-width">
+                        <label class="booking-form-label" for="experienceType">Experience Type</label>
+                        <select id="experienceType" name="experienceType" class="booking-form-select" required>
+                            <option value="">Select experience type</option>
+                            <option value="romantic-dinner">Romantic Dinner</option>
+                            <option value="family-celebration">Family Celebration</option>
+                            <option value="business-dining">Business Dining</option>
+                            <option value="chef-table">Chef's Table Experience</option>
+                            <option value="tasting-menu">Tasting Menu</option>
+                            <option value="custom">Custom Experience</option>
+                        </select>
+                    </div>
+                    
+                    <div class="booking-form-group">
+                        <label class="booking-form-label" for="numberOfGuests">Number of Guests</label>
+                        <select id="numberOfGuests" name="numberOfGuests" class="booking-form-select" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="7">7+ People</option>
+                        </select>
+                    </div>
+                    
+                    <div class="booking-form-group full-width">
+                        <label class="booking-form-label" for="specialRequests">Special Requests</label>
+                        <textarea id="specialRequests" name="specialRequests" class="booking-form-textarea" placeholder="Any dietary restrictions, allergies, or special requests..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="booking-form-submit" id="submit-booking-btn">
+                        <i class="fas fa-calendar-check"></i> Confirm Booking
+                    </button>
+                </form>
+                
+                <!-- Success Message -->
+                <div class="success-message" id="success-message">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Booking Confirmed! 🎉</h3>
+                    <p>Your culinary experience has been reserved. We'll send a confirmation email shortly and can't wait to welcome you to Maryam Kitchen!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Maryam Kitchen</h4>
+                <p>Where culinary artistry meets global sophistication. Our revolutionary dining experiences transcend borders and redefine luxury.</p>
+                <div class="footer-social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Our Menu</h4>
+                <ul>
+                    <li><a href="#">Starters & Appetizers</a></li>
+                    <li><a href="#">Main Courses</a></li>
+                    <li><a href="#">Desserts</a></li>
+                    <li><a href="#">Beverages</a></li>
+                    <li><a href="#">Chef's Specials</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Fine Dining</a></li>
+                    <li><a href="#">Private Events</a></li>
+                    <li><a href="#">Catering</a></li>
+                    <li><a href="#">Cooking Classes</a></li>
+                    <li><a href="#">International Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Abuja, Nigeria</li>
+                    <li><i class="fas fa-phone"></i> +234 800 000 0000</li>
+                    <li><i class="fas fa-envelope"></i> info@maryam-kitchen.com</li>
+                    <li><i class="fab fa-whatsapp"></i> WhatsApp Reservations</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Maryam Kitchen. All rights reserved. Crafted with passion and culinary excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Particle Background Container -->
+    <div class="particles-container" id="particles-container"></div>
+
+    <script>
+        // Cosmic Preloader System
+        document.addEventListener('DOMContentLoaded', function() {
+            const preloader = document.getElementById('preloader');
+            const progressBar = document.getElementById('progressBar');
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 10;
+                
+                if (progress > 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    
+                    // Complete loading
+                    setTimeout(() => {
+                        preloader.classList.add('fade-out');
+                    }, 500);
+                }
+                
+                progressBar.style.width = `${progress}%`;
+            }, 200);
+
+            // Initialize Vanta.js background
+            VANTA.NET({
+                el: "#particles-container",
+                mouseControls: true,
+                touchControls: true,
+                gyroControls: false,
+                minHeight: 200.00,
+                minWidth: 200.00,
+                scale: 1.00,
+                scaleMobile: 1.00,
+                color: 0xe5b80b,
+                backgroundColor: 0x1a1f36,
+                points: 12.00,
+                maxDistance: 22.00,
+                spacing: 18.00
+            });
+
+            // Header scroll effect
+            window.addEventListener('scroll', function() {
+                const header = document.getElementById('header');
+                if (window.scrollY > 100) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // Scroll to about section when clicking scroll indicator
+            document.querySelector('.scroll-indicator').addEventListener('click', function() {
+                document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // Booking Modal Functionality
+            const bookingModal = document.getElementById('booking-modal');
+            const bookExperienceBtn = document.getElementById('book-experience-btn');
+            const bookTableBtn = document.getElementById('book-table-btn');
+            const bookingClose = document.getElementById('booking-close');
+            const bookingFormModal = document.getElementById('booking-form-modal');
+            const successMessage = document.getElementById('success-message');
+            const submitBookingBtn = document.getElementById('submit-booking-btn');
+
+            // Open modal when Book Experience button is clicked
+            if (bookExperienceBtn) {
+                bookExperienceBtn.addEventListener('click', function() {
+                    bookingModal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+
+            // Open modal when Book Table button is clicked
+            if (bookTableBtn) {
+                bookTableBtn.addEventListener('click', function() {
+                    bookingModal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+
+            // Close modal
+            bookingClose.addEventListener('click', function() {
+                bookingModal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+
+            // Close modal when clicking outside
+            bookingModal.addEventListener('click', function(e) {
+                if (e.target === bookingModal) {
+                    bookingModal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Form submission with Formspree
+            bookingFormModal.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                submitBookingBtn.disabled = true;
+                submitBookingBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                
+                try {
+                    // Prepare form data for Formspree
+                    const formData = new FormData(bookingFormModal);
+                    
+                    // Send to Formspree
+                    const response = await fetch(bookingFormModal.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+                    
+                    if (response.ok) {
+                        // Show success message
+                        bookingFormModal.style.display = 'none';
+                        successMessage.classList.add('active');
+                        
+                        // Add celebration effect
+                        createCelebrationParticles();
+                        
+                    } else {
+                        const errorData = await response.json();
+                        throw new Error(errorData.error || 'Form submission failed');
+                    }
+                    
+                } catch (error) {
+                    console.error('Form submission error:', error);
+                    
+                    // Show user-friendly error message
+                    const errorMsg = error.message.includes('rate limit') 
+                        ? 'Too many submissions. Please try again in a few minutes.'
+                        : 'There was an error submitting your booking. Please try again or contact us directly.';
+                        
+                    alert(errorMsg);
+                    
+                } finally {
+                    // Reset button state
+                    submitBookingBtn.disabled = false;
+                    submitBookingBtn.innerHTML = '<i class="fas fa-calendar-check"></i> Confirm Booking';
+                }
+            });
+
+            // Celebration particles for success
+            function createCelebrationParticles() {
+                const container = document.querySelector('.booking-body');
+                for (let i = 0; i < 50; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'celebration-particle';
+                    particle.style.cssText = `
+                        position: absolute;
+                        width: 6px;
+                        height: 6px;
+                        background: var(--gold);
+                        border-radius: 50%;
+                        pointer-events: none;
+                        z-index: 100;
+                        left: 50%;
+                        top: 50%;
+                        animation: celebrate 1.5s ease-out forwards;
+                    `;
+                    
+                    const angle = Math.random() * Math.PI * 2;
+                    const distance = 100 + Math.random() * 200;
+                    const delay = Math.random() * 0.5;
+                    
+                    particle.style.setProperty('--angle', angle);
+                    particle.style.setProperty('--distance', distance + 'px');
+                    particle.style.animationDelay = delay + 's';
+                    
+                    container.appendChild(particle);
+                    
+                    // Remove particle after animation
+                    setTimeout(() => {
+                        particle.remove();
+                    }, 1500);
+                }
+                
+                // Add CSS for celebration animation
+                if (!document.querySelector('#celebration-styles')) {
+                    const style = document.createElement('style');
+                    style.id = 'celebration-styles';
+                    style.textContent = `
+                        @keyframes celebrate {
+                            0% {
+                                transform: translate(-50%, -50%) translate(0, 0) scale(1);
+                                opacity: 1;
+                            }
+                            100% {
+                                transform: translate(-50%, -50%) translate(
+                                    calc(cos(var(--angle)) * var(--distance)),
+                                    calc(sin(var(--angle)) * var(--distance))
+                                ) scale(0);
+                                opacity: 0;
+                            }
+                        }
+                    `;
+                    document.head.appendChild(style);
+                }
+            }
+
+            // Set minimum date to today
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('preferredDate').min = today;
+            document.getElementById('date').min = today;
+
+            // Keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && bookingModal.classList.contains('active')) {
+                    bookingModal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Cart functionality
+            const cartIcon = document.getElementById('cart-icon');
+            const cartSidebar = document.getElementById('cart-sidebar');
+            const closeCart = document.getElementById('close-cart');
+            const cartItems = document.getElementById('cart-items');
+            const cartTotalPrice = document.getElementById('cart-total-price');
+            const cartCount = document.querySelector('.cart-count');
+
+            let cart = [];
+            let totalPrice = 0;
+
+            // Toggle cart sidebar
+            cartIcon.addEventListener('click', () => {
+                cartSidebar.classList.add('active');
+            });
+
+            closeCart.addEventListener('click', () => {
+                cartSidebar.classList.remove('active');
+            });
+
+            // Sample menu data
+            const menuItems = [
+                {
+                    id: 1,
+                    name: "Truffle Arancini",
+                    price: 4500,
+                    image: "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "starters",
+                    description: "Crispy risotto balls with black truffle and parmesan"
+                },
+                {
+                    id: 2,
+                    name: "Wagyu Beef Carpaccio",
+                    price: 8900,
+                    image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "starters",
+                    description: "Thinly sliced premium Wagyu beef with capers and arugula"
+                },
+                {
+                    id: 3,
+                    name: "Lobster Thermidor",
+                    price: 18500,
+                    image: "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "mains",
+                    description: "Whole lobster with creamy brandy sauce and gruyere cheese"
+                },
+                {
+                    id: 4,
+                    name: "Duck Confit",
+                    price: 12500,
+                    image: "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "mains",
+                    description: "Slow-cooked duck leg with potato gratin and red wine reduction"
+                },
+                {
+                    id: 5,
+                    name: "Chocolate Soufflé",
+                    price: 6500,
+                    image: "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "desserts",
+                    description: "Warm chocolate soufflé with vanilla bean ice cream"
+                },
+                {
+                    id: 6,
+                    name: "Berry Pavlova",
+                    price: 5500,
+                    image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "desserts",
+                    description: "Crisp meringue with fresh berries and whipped cream"
+                },
+                {
+                    id: 7,
+                    name: "Signature Cocktail",
+                    price: 4500,
+                    image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "drinks",
+                    description: "Our signature blend of premium spirits and fresh ingredients"
+                },
+                {
+                    id: 8,
+                    name: "Wine Selection",
+                    price: 12000,
+                    image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+                    category: "drinks",
+                    description: "Curated selection of international wines by the bottle"
+                }
+            ];
+
+            // Generate menu items
+            const menuGrid = document.getElementById('menu-grid');
+            menuItems.forEach(item => {
+                const menuItem = document.createElement('div');
+                menuItem.className = 'menu-item';
+                menuItem.setAttribute('data-category', item.category);
+                menuItem.innerHTML = `
+                    <div class="menu-image">
+                        <img src="${item.image}" alt="${item.name}">
+                        <div class="menu-badge">${item.category.charAt(0).toUpperCase() + item.category.slice(1)}</div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>${item.name}</h3>
+                        <p>${item.description}</p>
+                        <div class="menu-price">
+                            <span class="price">₦${item.price.toLocaleString()}</span>
+                            <button class="add-to-cart" data-id="${item.id}">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                `;
+                menuGrid.appendChild(menuItem);
+            });
+
+            // Category filtering
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    const menuItems = document.querySelectorAll('.menu-item');
+                    
+                    menuItems.forEach(item => {
+                        if (category === 'all' || item.getAttribute('data-category') === category) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Add to cart functionality
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const itemId = parseInt(this.getAttribute('data-id'));
+                    const item = menuItems.find(i => i.id === itemId);
+                    
+                    // Check if item already in cart
+                    const existingItem = cart.find(cartItem => cartItem.id === itemId);
+                    
+                    if (existingItem) {
+                        existingItem.quantity += 1;
+                    } else {
+                        cart.push({
+                            id: item.id,
+                            name: item.name,
+                            price: item.price,
+                            image: item.image,
+                            quantity: 1
+                        });
+                    }
+                    
+                    updateCart();
+                    cartSidebar.classList.add('active');
+                    
+                    // Add animation to cart icon
+                    cartIcon.style.transform = 'scale(1.2)';
+                    setTimeout(() => {
+                        cartIcon.style.transform = 'scale(1)';
+                    }, 300);
+                });
+            });
+
+            // Update cart display
+            function updateCart() {
+                // Clear current cart items
+                cartItems.innerHTML = '';
+                totalPrice = 0;
+                
+                // Add items to cart
+                cart.forEach(item => {
+                    const cartItem = document.createElement('div');
+                    cartItem.className = 'cart-item';
+                    cartItem.innerHTML = `
+                        <div class="cart-item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                        </div>
+                        <div class="cart-item-details">
+                            <h4>${item.name}</h4>
+                            <div class="cart-item-price">₦${item.price.toLocaleString()}</div>
+                            <div class="cart-item-controls">
+                                <button class="quantity-btn decrease" data-id="${item.id}">-</button>
+                                <span class="quantity">${item.quantity}</span>
+                                <button class="quantity-btn increase" data-id="${item.id}">+</button>
+                                <button class="remove-item" data-id="${item.id}"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                    `;
+                    cartItems.appendChild(cartItem);
+                    
+                    totalPrice += item.price * item.quantity;
+                });
+                
+                // Update cart total and count
+                cartTotalPrice.textContent = `₦${totalPrice.toLocaleString()}`;
+                cartCount.textContent = cart.reduce((total, item) => total + item.quantity, 0);
+                
+                // Add event listeners to cart controls
+                document.querySelectorAll('.decrease').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const itemId = parseInt(this.getAttribute('data-id'));
+                        const item = cart.find(cartItem => cartItem.id === itemId);
+                        
+                        if (item.quantity > 1) {
+                            item.quantity -= 1;
+                        } else {
+                            cart = cart.filter(cartItem => cartItem.id !== itemId);
+                        }
+                        
+                        updateCart();
+                    });
+                });
+                
+                document.querySelectorAll('.increase').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const itemId = parseInt(this.getAttribute('data-id'));
+                        const item = cart.find(cartItem => cartItem.id === itemId);
+                        item.quantity += 1;
+                        updateCart();
+                    });
+                });
+                
+                document.querySelectorAll('.remove-item').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const itemId = parseInt(this.getAttribute('data-id'));
+                        cart = cart.filter(cartItem => cartItem.id !== itemId);
+                        updateCart();
+                    });
+                });
+            }
+
+            // Testimonial slider
+            const testimonialTrack = document.querySelector('.testimonial-track');
+            const slides = document.querySelectorAll('.testimonial-slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            let currentSlide = 0;
+            
+            function goToSlide(index) {
+                testimonialTrack.style.transform = `translateX(-${index * 100}%)`;
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[index].classList.add('active');
+                currentSlide = index;
+            }
+            
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => goToSlide(index));
+            });
+            
+            // Auto-advance slides
+            setInterval(() => {
+                currentSlide = (currentSlide + 1) % slides.length;
+                goToSlide(currentSlide);
+            }, 5000);
+
+            // Scroll animations
+            function checkVisibility() {
+                const items = document.querySelectorAll('.menu-item, .gallery-item');
+                
+                items.forEach(item => {
+                    const itemTop = item.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+                    
+                    if (itemTop < windowHeight - 100) {
+                        item.classList.add('visible');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', checkVisibility);
+            window.addEventListener('load', checkVisibility);
+
+            // Booking form submission
+            document.getElementById('booking-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                const submitBtn = this.querySelector('.submit-btn');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                submitBtn.disabled = true;
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    alert('Thank you for your booking request! We will confirm your reservation shortly.');
+                    this.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 2000);
+            });
+
+            // Newsletter form submission
+            document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                const submitBtn = this.querySelector('.newsletter-btn');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+                submitBtn.disabled = true;
+                
+                // Simulate form submission
+                setTimeout(() => {
+                    const email = this.querySelector('.newsletter-input').value;
+                    alert(`Thank you for subscribing with ${email}! You'll receive our latest updates soon.`);
+                    this.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 2000);
+            });
+
+            // View Menu button scroll to menu section
+            document.getElementById('view-menu-btn').addEventListener('click', function() {
+                document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
